@@ -68,3 +68,19 @@ docs/plan.md
 scratch_*.py
 scratch_*.txt
 scratch_*.json
+
+# Eval pipeline generated files
+.eval_junit.xml
+.eval_coverage.json
+eval_final_run.log
+eval_final_run_fixed.log
+
+# Coverage reports (keep eval/reports for git-tracked baseline)
+backend/.coverage
+backend/htmlcov/
+frontend/coverage/
+frontend/.next/
+
+# IDE & Editor caches
+.ruff_cache/
+.pytest_cache/

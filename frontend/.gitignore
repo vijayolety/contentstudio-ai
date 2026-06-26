@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# jest & test output
+.eval_junit.xml
+htmlcov/
+jest.coverage.json

@@ -1,0 +1,27 @@
+# Python coverage reports
+.coverage
+htmlcov/
+.coverage.*
+
+# Pytest cache
+.pytest_cache/
+
+# Eval pipeline generated files
+.eval_junit.xml
+.eval_coverage.json
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.pyc
