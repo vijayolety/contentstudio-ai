@@ -1,0 +1,97 @@
+{
+  "run_id": "884f25c4-1eda-418e-8f6f-1687747ce5bf",
+  "build_id": "content-studio-v1.0",
+  "timestamp": "2026-06-26T08:37:05.088590+00:00",
+  "dataset_version": "v1.0",
+  "model": "claude-sonnet-4-6",
+  "model_version": "claude-sonnet-4-6-20250514",
+  "prompt_version": "rubric-v1.0",
+  "temperature": 0.0,
+  "functional_score": 100.0,
+  "compilation_success": true,
+  "security_findings": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 5
+  },
+  "coverage_score": 0.0,
+  "bug_introduction_rate": 0.0,
+  "code_quality_score": 75.0,
+  "documentation_score": 70.0,
+  "drs": 58.5,
+  "status": "FAIL",
+  "blocked_by": [],
+  "issues": [
+    {
+      "severity": "P2",
+      "metric": "security",
+      "description": "[B105] Possible hardcoded password: 'access' CWE-259  --  severity=LOW, confidence=MEDIUM",
+      "file": "app\\api\\deps.py",
+      "line": 31
+    },
+    {
+      "severity": "P2",
+      "metric": "security",
+      "description": "[B110] Try, Except, Pass detected. CWE-703  --  severity=LOW, confidence=HIGH",
+      "file": "app\\services\\ai_preference.py",
+      "line": 79
+    },
+    {
+      "severity": "P2",
+      "metric": "security",
+      "description": "[B110] Try, Except, Pass detected. CWE-703  --  severity=LOW, confidence=HIGH",
+      "file": "app\\services\\ai_preference.py",
+      "line": 118
+    },
+    {
+      "severity": "P2",
+      "metric": "security",
+      "description": "[B110] Try, Except, Pass detected. CWE-703  --  severity=LOW, confidence=HIGH",
+      "file": "app\\services\\ai_preference.py",
+      "line": 188
+    },
+    {
+      "severity": "P2",
+      "metric": "security",
+      "description": "[B110] Try, Except, Pass detected. CWE-703  --  severity=LOW, confidence=HIGH",
+      "file": "app\\services\\pipeline.py",
+      "line": 947
+    },
+    {
+      "severity": "P0",
+      "metric": "security",
+      "description": "security score 90.0 below floor 100.0",
+      "file": "",
+      "line": null
+    },
+    {
+      "severity": "P0",
+      "metric": "test_coverage",
+      "description": "test_coverage score 0.0 below floor 60.0",
+      "file": "",
+      "line": null
+    }
+  ],
+  "false_positive_flags": [],
+  "cost_usd": 0.0,
+  "runtime_seconds": 10,
+  "tools_skipped": [
+    "semgrep"
+  ],
+  "layer1_detail": {
+    "test_total": 177,
+    "test_passed": 177,
+    "test_failed": 0,
+    "test_errors": 0,
+    "test_skipped": 0,
+    "lint_errors": 0,
+    "lint_warnings": 0,
+    "lint_pre_score": 100.0,
+    "compilation_total": 95,
+    "compilation_failed": 0,
+    "languages_checked": [
+      "python"
+    ]
+  }
+}

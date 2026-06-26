@@ -944,8 +944,8 @@ Return ONLY valid JSON."""
                 for c in clips:
                     try:
                         c.close()
-                    except:
-                        pass
+                    except Exception:
+                        logger.debug("failed_to_close_video_clip")
                         
         await asyncio.to_thread(_merge_videos, downloaded_paths, final_path)
 

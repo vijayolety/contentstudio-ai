@@ -1,0 +1,43 @@
+{
+  "run_id": "db0f4471-4085-47db-95b8-ae477517f3ab",
+  "build_id": "content-studio-v1.0",
+  "timestamp": "2026-06-26T08:37:52.135258+00:00",
+  "dataset_version": "v1.0",
+  "model": "claude-sonnet-4-6",
+  "model_version": "",
+  "prompt_version": "",
+  "temperature": 0.0,
+  "functional_score": 0.0,
+  "compilation_success": false,
+  "security_findings": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "coverage_score": 0.0,
+  "bug_introduction_rate": 0.0,
+  "code_quality_score": null,
+  "documentation_score": null,
+  "drs": null,
+  "status": "BLOCKED",
+  "blocked_by": [
+    "compilation_success_rate=98.5% (required 100%)"
+  ],
+  "issues": [
+    {
+      "severity": "P0",
+      "metric": "compilation",
+      "description": "tsc failed (exit 1): \u001b[41m                                                                               \u001b[0m\n\u001b[41m\u001b[37m                This is not the tsc command you are looking for                \u001b[0m\n\u001b[41m                                                                               \u001b[0m\n\nTo get access to the TypeScript compiler, \u001b[34mtsc\u001b[0m, from the command line either:\n\n- Use \u001b[1mnpm install typescript\u001b[0m to",
+      "file": "<tsc>",
+      "line": null
+    }
+  ],
+  "false_positive_flags": [],
+  "cost_usd": 0.0,
+  "runtime_seconds": 1,
+  "tools_skipped": [
+    "semgrep"
+  ],
+  "layer1_detail": {}
+}

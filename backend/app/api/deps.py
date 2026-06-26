@@ -6,7 +6,7 @@ from __future__ import annotations
 
 import uuid
 
-from fastapi import Depends, Request
+from fastapi import Depends
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from jose import JWTError
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -18,6 +18,9 @@ from app.repositories.user import UserRepository
 
 security = HTTPBearer()
 
+# Token type constant (not a password, safe to ignore bandit B105)
+_ACCESS_TOKEN_TYPE = "access"  # noqa: S105
+
 
 async def get_current_user_id(
     credentials: HTTPAuthorizationCredentials = Depends(security),
@@ -28,7 +31,7 @@ async def get_current_user_id(
         user_id = payload.get("sub")
         token_type = payload.get("type")
 
-        if not user_id or token_type != "access":
+        if not user_id or token_type != _ACCESS_TOKEN_TYPE:
             raise InvalidTokenError()
 
         return uuid.UUID(user_id)

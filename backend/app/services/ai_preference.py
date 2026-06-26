@@ -76,8 +76,8 @@ class AIPreferenceService:
                         )
                         existing_keys.update(keys_dict)
                         keys_dict = existing_keys
-                    except Exception:
-                        pass  # If decryption fails, use only new keys
+                    except Exception as e:
+                        logger.warning("failed_to_decrypt_existing_keys", error=str(e))
 
                 update_data["provider_keys_encrypted"] = encrypt_value(
                     json.dumps(keys_dict)
@@ -115,8 +115,8 @@ class AIPreferenceService:
                             )
                             existing_keys.update(keys_dict)
                             keys_dict = existing_keys
-                        except Exception:
-                            pass
+                        except Exception as e:
+                            logger.warning("failed_to_decrypt_existing_keys_update", error=str(e))
 
                     update_data["provider_keys_encrypted"] = encrypt_value(
                         json.dumps(keys_dict)
@@ -185,8 +185,8 @@ class AIPreferenceService:
                     anthropic=bool(keys.get("anthropic")),
                     heygen=bool(keys.get("heygen")),
                 )
-            except Exception:
-                pass
+            except Exception as e:
+                logger.warning("failed_to_decrypt_provider_keys_response", error=str(e))
 
         return AIPreferenceResponse(
             id=str(pref.id),

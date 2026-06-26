@@ -1,0 +1,22 @@
+# L180 AI Eval Pipeline — Layer 1 dependencies
+# Install with: pip install -r eval/requirements.txt
+
+# ── Required ─────────────────────────────────────────────────────────────────
+# Python security scanner (bandit)
+bandit>=1.7.0
+
+# Python linter (ruff — also in backend dev deps)
+ruff>=0.5.0
+
+# Python test runner
+pytest>=8.0.0
+
+# ── Optional but recommended ──────────────────────────────────────────────────
+# Test coverage measurement
+pytest-cov>=5.0.0
+
+# JUnit XML output for test reports (fallback parser uses stdlib xml)
+# pytest generates --junit-xml natively; no extra plugin needed
+
+# Multi-language SAST (optional — skip gracefully if not installed)
+# semgrep>=1.0.0    # uncomment if semgrep is available on this machine
