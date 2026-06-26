@@ -19,7 +19,7 @@ from app.repositories.user import UserRepository
 security = HTTPBearer()
 
 # Token type constant (not a password, safe to ignore bandit B105)
-_ACCESS_TOKEN_TYPE = "access"  # noqa: S105
+_ACCESS_TOKEN_TYPE = "access"  # nosec: B105
 
 
 async def get_current_user_id(
