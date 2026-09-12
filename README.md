@@ -1,4 +1,4 @@
-# AI Content Studio
+# From Ideas to Publish-Ready Content: An AI-Powered Content Studio
 
 > Transform a topic into a complete AI-generated video — through a guided, stage-by-stage pipeline.
 
